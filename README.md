@@ -26,6 +26,9 @@ templates/
 
 ### 목차
 
+#### AI-Agent
+- [FAP (For Agent Protocol)](./notes/AI-Agent/fap.md)
+
 <!-- 분야별로 섹션을 추가하세요. 예:
 
 #### DataBase
