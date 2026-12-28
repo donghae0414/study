@@ -28,6 +28,7 @@ templates/
 
 #### AI-Agent
 - [FAP (For Agent Protocol)](./notes/AI-Agent/fap.md)
+- [fap-drivers: FAP 참조 구현](./notes/AI-Agent/fap-drivers.md)
 
 <!-- 분야별로 섹션을 추가하세요. 예:
 
