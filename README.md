@@ -31,6 +31,7 @@ templates/
 - [fap-drivers: FAP 참조 구현](./notes/AI-Agent/fap-drivers.md)
 - [TypeClaw 메모리 루프](./notes/AI-Agent/typeclaw-memory.md)
 - [TypeClaw 채널과 engagement](./notes/AI-Agent/typeclaw-channel.md)
+- [개인 agent 서비스 아키텍처와 microVM 격리](./notes/AI-Agent/personal-agent-architecture.md)
 
 <!-- 분야별로 섹션을 추가하세요. 예:
 
