@@ -34,6 +34,7 @@ templates/
 - [개인 agent 서비스 아키텍처와 microVM 격리](./notes/AI-Agent/personal-agent-architecture.md)
 - [Dori: 메시지 전달, Dori mode, 메신저 연동](./notes/AI-Agent/dori-superagent.md)
 - [MCP와 MCP Apps](./notes/AI-Agent/mcp.md)
+- [에이전트 프로토콜: ACP, AG-UI, A2A](./notes/AI-Agent/a2a.md)
 
 <!-- 분야별로 섹션을 추가하세요. 예:
 
