@@ -36,6 +36,9 @@ templates/
 - [MCP와 MCP Apps](./notes/AI-Agent/mcp.md)
 - [에이전트 프로토콜: ACP, AG-UI, A2A](./notes/AI-Agent/a2a.md)
 
+#### Reading
+- [로지컬 씽킹](./notes/Reading/logical-thinking.md)
+
 <!-- 분야별로 섹션을 추가하세요. 예:
 
 #### DataBase
